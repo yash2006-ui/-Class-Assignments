@@ -1,0 +1,6 @@
+a = int(input("Enter the number:"))
+b = int(input("Enter the second number:"))
+print("A + B =",a+b)
+print("A - B =",a-b)
+print("A x B =",a*b)
+print("A / B =",a/b)
